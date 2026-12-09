@@ -1,5 +1,6 @@
 # Expense Dashboard for Dutch Bank Exports
-## Problem: Students and expats juggle several Dutch bank accounts whose CSV exports all use different columns and formats. Budgeting apps cost money or ask for bank access. People want a private, local tool that turns the CSVs they already have into a single, categorised budget overview, with their data never leaving their brower..
+## Problem: 
+Students and expats juggle several Dutch bank accounts whose CSV exports all use different columns and formats. Budgeting apps cost money or ask for bank access. People want a private, local tool that turns the CSVs they already have into a single, categorised budget overview, with their data never leaving their brower..
 ## What it does 
 - **Imports CSV exports from multiple Dutch banks.** Each bank gets a column-mapping profile, so ING, ABN AMRO, Rabobank and others all load without manual cleanup.
 - **Normalises every transaction into one model.** Dates, amounts, and descriptions are converted to a single consistent format, so accounts from different banks can be viewed together.
