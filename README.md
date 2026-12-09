@@ -14,5 +14,5 @@ Students and expats juggle several Dutch bank accounts whose CSV exports all use
 ## Quality (tests, coverage, eval metrics table, load-test result)
 ## Run it locally (5 commands or fewer; .env.example provided)
 ## Key decisions (3 trade-offs you made and what you gave up)
-## Limitations & next (honest; shows judgement)
+## Limitations & next (honest; shows judgement) A list of blockers and how you tackled them
 ## What I learned (2-3 sentences)
