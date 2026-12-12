@@ -1,75 +1,18 @@
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+# Expense Dashboard for Dutch Bank Exports
+## Problem: 
+Students and expats juggle several Dutch bank accounts whose CSV exports all use different columns and formats. Budgeting apps cost money or ask for bank access. People want a private, local tool that turns the CSVs they already have into a single, categorised budget overview, with their data never leaving their brower..
+## What it does 
+- **Imports CSV exports from multiple Dutch banks.** Each bank gets a column-mapping profile, so ING, ABN AMRO, Rabobank and others all load without manual cleanup.
+- **Normalises every transaction into one model.** Dates, amounts, and descriptions are converted to a single consistent format, so accounts from different banks can be viewed together.
+- **Handles messy files.** Malformed rows and broken exports are caught and reported instead of crashing the app or silently corrupting your data.
+- **Categorises spending with editable rules.** Rules like "Albert Heijn → Groceries" are applied automatically, and you can add or change them yourself.
+- **Visualises where your money goes.** Monthly totals and per-category charts show trends at a glance.
+- **Warns you when you go over budget.** Set a threshold per category and see a warning as soon as you exceed it.
+- **Keeps your data private.** Everything runs in your browser, with no account, no bank login, no server, and nothing uploaded.
+## Architecture (Mermaid C4 container diagram + 1 sequence diagram)
+## Tech stack & why (each choice + one-line reason; link ADRs)
+## Quality (tests, coverage, eval metrics table, load-test result)
+## Run it locally (5 commands or fewer; .env.example provided)
+## Key decisions (3 trade-offs you made and what you gave up)
+## Limitations & next (honest; shows judgement) A list of blockers and how you tackled them
+## What I learned (2-3 sentences)
